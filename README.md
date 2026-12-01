@@ -78,13 +78,61 @@ python3 ros2_ws/scripts/replay_evidence.py assets/reference_bag runs/task01_repl
 
 ## 任务二　参数配置错误的检测与诊断
 
-基线阈值为 `minimum_fill: 0.58`，使用包内 `config/debug.yaml`。从以下入口加载指定文件：
+`minimum_fill` 有两份配置：
+
+| 文件 | 用途 | 值 | 入口 |
+| --- | --- | ---: | --- |
+| `config/debug.yaml` | 调试基线，可省略 `config:=` 使用 | 0.58 | `mode:=debug` |
+| `config/competition.yaml` | 比赛冻结配置 | 0.58 | `mode:=competition` + `config:=` |
+
+启动时先校验配置，再创建检测节点。顶层节点必须是 `detector`，参数名必须已知，`minimum_fill` 必须是 `[0, 1]` 内的浮点数；比赛配置还必须包含全部检测参数。错误会在检测开始前终止 launch。
+
+合法比赛配置：
 
 ```bash
-ros2 launch ball_vision ball_pipeline.launch.py video:="$PWD/assets/clip_a.mp4" config:="$PWD/cases/params/explicit_default.yaml"
+ros2 launch ball_vision ball_pipeline.launch.py mode:=competition \
+  config:="$PWD/ros2_ws/src/ball_vision/config/competition.yaml" \
+  video:="$PWD/assets/clip_a.mp4"
 ```
 
-`cases/params/` 提供显式合法值、节点名错配、类型错误三份验收输入。比赛与调试配置的区分、校验与入口由你实现。运行时验证用片段 A 第 80 帧，把调试阈值从 `0.58` 改成浮点数 `1.0`，核对改动前后该帧的检测行为。
+两类错误样例：
+
+```bash
+ros2 launch ball_vision ball_pipeline.launch.py mode:=competition \
+  config:="$PWD/cases/params/wrong_node.yaml" video:="$PWD/assets/clip_a.mp4"
+# Invalid detector config ...: expected top-level node 'detector', found ['old_detector']
+
+ros2 launch ball_vision ball_pipeline.launch.py mode:=competition \
+  config:="$PWD/cases/params/wrong_type.yaml" video:="$PWD/assets/clip_a.mp4"
+# Invalid detector config ...: minimum_fill must be a float, got int (1)
+```
+
+调试模式省略 `config:=` 时使用 `config/debug.yaml`。循环播放片段 A 并在运行中改参：
+
+```bash
+ros2 launch ball_vision ball_pipeline.launch.py mode:=debug \
+  video:="$PWD/assets/clip_a.mp4" loop:=true fps:=30.0 trace_dir:=runs/task02_debug
+ros2 param set --no-daemon --spin-time 5 /detector minimum_fill 1.0
+ros2 param get --no-daemon --spin-time 5 /detector minimum_fill
+```
+
+`loop:=true` 时 `source.csv` 的帧号跨轮累加；片段 A 每轮 116 帧，第 k 轮的第 80 帧是 `116*k+80`。用 `source.csv` 的帧号取时间戳，再到 `preview.csv` 查同一时间戳的检测记录：
+
+```bash
+S=$(awk -F, '$1==80{print $2}' runs/task02_debug/source.csv | tr -d '\r')
+grep "^$S," runs/task02_debug/preview.csv
+```
+
+本次实跑证据：
+
+| 轮次 | 视频帧 | source 帧 | `stamp_ns` | `minimum_fill` | 检测数 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 80 | 80 | 1796118795655063331 | 0.58 | 1 |
+| 7 | 80 | 776 | 1796118818855062023 | 1.0 | 0 |
+
+比赛模式必须显式提供完整配置并通过预检，不能依赖默认值；调试模式可省略配置使用 `debug.yaml` 的 0.58，也可显式局部覆盖（如 `explicit_default.yaml`），任何显式配置仍会校验。运行中改参只用于调试，确认后应写回配置并重启。
+
+完整日志、`frame80_before_after.csv` 和说明见 [`submission/task02/`](submission/task02/)。
 
 ## 任务三　保存训练快照与复查录像
 

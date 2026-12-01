@@ -1,0 +1,82 @@
+[INFO] [launch]: All log files can be found below /home/nobody-le/.ros/log/2026-12-01-17-53-12-491162-nobody-210387
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Detector config mode=debug path=/home/nobody-le/projects/rt-ros2-training-lab/ros2_ws/src/ball_vision/config/debug.yaml
+[INFO] [detector-1]: process started with pid [210393]
+[INFO] [video_source-2]: process started with pid [210394]
+[INFO] [preview-3]: process started with pid [210395]
+[detector-1] [INFO] [1796118792.931448914] [detector]: Effective minimum_fill=0.58
+[video_source-2] [INFO] [1796118792.964786870] [video_source]: Source started at 30 fps
+[detector-1] [INFO] [1796118792.980631378] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796118793.209400136] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118793.852212271] [preview]: STATS received=20 valid=20 detected=0
+[video_source-2] [INFO] [1796118793.955819489] [video_source]: Frame 30
+[preview-3] [INFO] [1796118794.852036933] [preview]: STATS received=50 valid=50 detected=0
+[video_source-2] [INFO] [1796118794.955502952] [video_source]: Frame 60
+[preview-3] [INFO] [1796118795.625324993] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118795.691307725] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118795.852522506] [preview]: STATS received=80 valid=80 detected=2
+[video_source-2] [INFO] [1796118795.955567305] [video_source]: Frame 90
+[preview-3] [INFO] [1796118796.357555015] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118796.490758770] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118796.557504804] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118796.657367702] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118796.852633229] [preview]: STATS received=110 valid=110 detected=9
+[video_source-2] [INFO] [1796118796.955734556] [video_source]: Frame 120
+[preview-3] [INFO] [1796118797.851718428] [preview]: STATS received=140 valid=140 detected=9
+[video_source-2] [INFO] [1796118797.955448393] [video_source]: Frame 150
+[preview-3] [INFO] [1796118798.851781124] [preview]: STATS received=170 valid=170 detected=9
+[video_source-2] [INFO] [1796118798.955602875] [video_source]: Frame 180
+[preview-3] [INFO] [1796118799.491185975] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118799.557425513] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118799.851764664] [preview]: STATS received=200 valid=200 detected=11
+[video_source-2] [INFO] [1796118799.955690260] [video_source]: Frame 210
+[preview-3] [INFO] [1796118800.223854874] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118800.357323136] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118800.424024608] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118800.524101885] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118800.852010494] [preview]: STATS received=230 valid=230 detected=18
+[video_source-2] [INFO] [1796118800.956931213] [video_source]: Frame 240
+[preview-3] [INFO] [1796118801.852820884] [preview]: STATS received=260 valid=260 detected=18
+[video_source-2] [INFO] [1796118801.955807644] [video_source]: Frame 270
+[preview-3] [INFO] [1796118802.852485805] [preview]: STATS received=290 valid=290 detected=18
+[video_source-2] [INFO] [1796118802.955807932] [video_source]: Frame 300
+[preview-3] [INFO] [1796118803.357421986] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118803.424325429] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118803.852425277] [preview]: STATS received=320 valid=320 detected=20
+[video_source-2] [INFO] [1796118803.955747272] [video_source]: Frame 330
+[preview-3] [INFO] [1796118804.091861208] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118804.224780743] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118804.291138307] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118804.391252906] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118804.852623419] [preview]: STATS received=350 valid=350 detected=27
+[video_source-2] [INFO] [1796118804.956483352] [video_source]: Frame 360
+[preview-3] [INFO] [1796118805.077665276] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796118805.090656673] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118805.851818092] [preview]: STATS received=380 valid=380 detected=27
+[video_source-2] [INFO] [1796118805.956298289] [video_source]: Frame 390
+[preview-3] [INFO] [1796118806.852103453] [preview]: STATS received=410 valid=410 detected=27
+[video_source-2] [INFO] [1796118806.955490425] [video_source]: Frame 420
+[preview-3] [INFO] [1796118807.851789468] [preview]: STATS received=440 valid=440 detected=27
+[video_source-2] [INFO] [1796118807.955907048] [video_source]: Frame 450
+[preview-3] [INFO] [1796118808.852030735] [preview]: STATS received=470 valid=470 detected=27
+[video_source-2] [INFO] [1796118808.955851514] [video_source]: Frame 480
+[preview-3] [INFO] [1796118809.852402561] [preview]: STATS received=500 valid=500 detected=27
+[video_source-2] [INFO] [1796118809.955718430] [video_source]: Frame 510
+[preview-3] [INFO] [1796118810.852778082] [preview]: STATS received=530 valid=530 detected=27
+[video_source-2] [INFO] [1796118810.956894573] [video_source]: Frame 540
+[preview-3] [INFO] [1796118811.852355961] [preview]: STATS received=560 valid=560 detected=27
+[video_source-2] [INFO] [1796118811.956685367] [video_source]: Frame 570
+[preview-3] [INFO] [1796118812.852479365] [preview]: STATS received=590 valid=590 detected=27
+[video_source-2] [INFO] [1796118812.956512886] [video_source]: Frame 600
+[preview-3] [INFO] [1796118813.852375687] [preview]: STATS received=620 valid=620 detected=27
+[video_source-2] [INFO] [1796118813.956573622] [video_source]: Frame 630
+[preview-3] [INFO] [1796118814.852043945] [preview]: STATS received=650 valid=650 detected=27
+[video_source-2] [INFO] [1796118814.955563311] [video_source]: Frame 660
+[preview-3] [INFO] [1796118815.852029972] [preview]: STATS received=680 valid=680 detected=27
+[video_source-2] [INFO] [1796118815.955572563] [video_source]: Frame 690
+[preview-3] [INFO] [1796118816.851950320] [preview]: STATS received=710 valid=710 detected=27
+[video_source-2] [INFO] [1796118816.956934951] [video_source]: Frame 720
+[preview-3] [INFO] [1796118817.852604857] [preview]: STATS received=740 valid=740 detected=27
+[video_source-2] [INFO] [1796118817.955786326] [video_source]: Frame 750
+[preview-3] [INFO] [1796118818.852581085] [preview]: STATS received=770 valid=770 detected=27
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)

@@ -1,0 +1,3 @@
+loop,video_frame,source_frame,stamp_ns,minimum_fill,detections
+0,80,80,1796118795655063331,0.58,1
+6,80,776,1796118818855062023,1.0,0

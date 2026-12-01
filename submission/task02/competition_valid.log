@@ -1,0 +1,24 @@
+[INFO] [launch]: All log files can be found below /home/nobody-le/.ros/log/2026-12-01-17-52-52-222285-nobody-210085
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Detector config mode=competition path=/home/nobody-le/projects/rt-ros2-training-lab/ros2_ws/src/ball_vision/config/competition.yaml
+[INFO] [detector-1]: process started with pid [210088]
+[INFO] [video_source-2]: process started with pid [210089]
+[INFO] [preview-3]: process started with pid [210090]
+[detector-1] [INFO] [1796118772.682499758] [detector]: Effective minimum_fill=0.58
+[video_source-2] [INFO] [1796118772.707085369] [video_source]: Source started at 30 fps
+[detector-1] [INFO] [1796118772.737676483] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796118772.766798723] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118773.187956555] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796118773.200563520] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118773.587895562] [preview]: STATS received=26 valid=26 detected=0
+[video_source-2] [INFO] [1796118773.698212485] [video_source]: Frame 30
+[preview-3] [INFO] [1796118774.588125915] [preview]: STATS received=56 valid=56 detected=0
+[video_source-2] [INFO] [1796118774.698172275] [video_source]: Frame 60
+[preview-3] [INFO] [1796118775.367207987] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118775.433211319] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118775.588101139] [preview]: STATS received=86 valid=86 detected=2
+[video_source-2] [INFO] [1796118775.698520100] [video_source]: Frame 90
+[preview-3] [INFO] [1796118776.100691512] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796118776.233192264] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796118776.299862398] [preview]: STATE DETECTED
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
