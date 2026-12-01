@@ -31,8 +31,8 @@ class Detector(Node):
         defaults = {p.name: p.value for p in self.get_parameters([
             "hsv_low", "hsv_high", "minimum_fill", "minimum_radius", "maximum_radius_fraction",
         ])}
-        if self.policy not in ("inline", "fifo") or depth < 1:
-            raise ValueError("Expected a positive subscription depth and inline or fifo.")
+        if self.policy not in ("inline", "fifo", "latest") or depth < 1:
+            raise ValueError("Expected a positive subscription depth and inline, fifo or latest.")
         self.get_logger().info(f"Effective minimum_fill={defaults['minimum_fill']}")
         self.thresholds = defaults
         self.add_on_set_parameters_callback(self.validate)
@@ -44,7 +44,8 @@ class Detector(Node):
         self.stop = Event()
         self.worker = None
         if self.policy != "inline":
-            self.pending = Queue(maxsize=10)
+            # fifo keeps a bounded backlog; latest keeps one slot that every new frame replaces.
+            self.pending = Queue(maxsize=1 if self.policy == "latest" else 10)
             self.worker = Thread(target=self.drain, name="detection-worker", daemon=True)
             self.worker.start()
         self.create_subscription(Image, "/camera/image_raw", self.receive, image_qos(depth))

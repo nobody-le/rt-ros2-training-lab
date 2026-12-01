@@ -1,0 +1,2 @@
+video,policy,published,processed,skipped,received,valid_age_ms,valid_results,over_valid_age,age_p95_ms,app_wait_p95_ms,raw_recorded,raw_missing
+clip_a.mp4,fifo,116,85,31,85,100.0,2,83,465.33,412.86,116,0

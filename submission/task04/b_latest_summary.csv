@@ -1,0 +1,2 @@
+video,policy,published,processed,skipped,received,valid_age_ms,valid_results,over_valid_age,age_p95_ms,app_wait_p95_ms,raw_recorded,raw_missing
+clip_b.mp4,latest,101,67,34,67,100.0,66,1,84.27,32.19,101,0

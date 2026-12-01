@@ -170,15 +170,29 @@ ros2 run ball_vision review_client "$PWD/assets/reference_bag" --start-frame 15 
 
 ## 任务四　验证预览实时性与复盘完整性
 
-运行基线前停止其他视觉链路。基线为图像订阅深度 1、Best Effort，节点内部按到达顺序保留最多 10 个待处理帧。输入为 30 FPS，实际处理不足 50 ms 时补足到 50 ms。
+预览结果有效期取 **100 ms**：从原图 `header.stamp` 到预览收到对应检测结果，超过即视为过期。预览面向场边操作者实时观察；训练复盘使用录包中的全部原图，不依赖预览是否跳帧。
+
+统一条件为 30 FPS、单帧处理至少 50 ms、Best Effort、订阅深度 1。运行前停止其他视觉链路，每次使用新目录：
 
 ```bash
 python3 ros2_ws/scripts/benchmark.py assets/clip_a.mp4 runs/task04_a_fifo --policy fifo --valid-age-ms 100
+python3 ros2_ws/scripts/benchmark.py assets/clip_a.mp4 runs/task04_a_latest --policy latest --valid-age-ms 100
+python3 ros2_ws/scripts/benchmark.py assets/clip_b.mp4 runs/task04_b_latest --policy latest --valid-age-ms 100
 ```
 
-工具等待录包发现原图和检测两个话题后才启动供图。每次运行用一个新目录。选用最新待处理帧方案时，补齐节点内部策略，并用同一工具的 `--policy latest` 测量。两组的输入、负载、QoS 和有效期限一致。片段 B 复验沿用在 A 上选定的设置，按题面保留失败结果。
+fifo 是现有基线：`detector` 应用层队列最多保留 10 个待处理帧，满时丢最旧。latest 只保留 1 个待处理槽，新帧覆盖旧待处理帧；原图仍由 `ros2 bag record` 独立保存，因此复盘不缺源图。
 
-`summary.csv` 汇总源端发布、处理、跳过、有效结果、年龄 P95、原图入包和缺录数量。`missing_raw.csv` 列出具体缺录源帧；`launch.log` 留有实际队列设置与预览状态。帧龄 P95 仅按预览收到的结果计算。暂停恢复用循环播放的链路单独观察，暂停两个实时时钟秒，并核对 `STALE`、`STREAM_LOST` 和新结果恢复。
+| 片段 | 策略 | 发布 | 处理 | 跳过 | 预览收到 | 有效期内 | P95 | 原图入包 | 缺录 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | fifo | 116 | 85 | 31 | 85 | 2 | 465.33 ms | 116 | 0 |
+| A | latest | 116 | 76 | 40 | 76 | 76 | 83.48 ms | 116 | 0 |
+| B | latest | 101 | 67 | 34 | 67 | 66 | 84.27 ms | 101 | 0 |
+
+是否满足预览要求按 P95 ≤ 100 ms 判定；B 仍有 1 帧超过 100 ms，已单独列出。latest 在 A 上把 P95 从 465.33 ms 降到 83.48 ms，有效结果从 2/85 提高到 76/76，代价是多跳过 9 帧，对实时预览可接受。B 复验 P95 84.27 ms、66/67 有效、原图 101/101 入包且缺录 0，支持选择 latest。
+
+暂停恢复用循环链路单独观察：暂停 `/video_source` 约 2 s 后恢复，约 0.09 s 进入 `STALE`，约 0.49 s 进入 `STREAM_LOST`；恢复供图后约 0.004 s 重新收到结果。完整状态见 [pause_resume.txt](submission/task04/pause_resume.txt)。
+
+`summary.csv` 记录发布、处理、跳过、有效结果、年龄 P95、原图入包和缺录；`missing_raw.csv` 列出缺录源帧。三次数据已填入 [测量记录表](submission/task04-metrics.csv)，汇总与结论见 [submission/task04/summary.md](submission/task04/summary.md)。
 
 ## 素材与提交
 
