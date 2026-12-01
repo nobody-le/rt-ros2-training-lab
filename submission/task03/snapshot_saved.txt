@@ -1,0 +1,6 @@
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='Saved /home/nobody-le/projects/rt-ros2-training-lab/runs/snapshots/snapshot_20261201-225107_617929.png')
+

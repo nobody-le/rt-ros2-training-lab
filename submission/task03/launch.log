@@ -1,0 +1,339 @@
+[INFO] [launch]: All log files can be found below /home/nobody-le/.ros/log/2026-12-01-22-49-59-136644-nobody-221754
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Detector config mode=debug path=/home/nobody-le/projects/rt-ros2-training-lab/ros2_ws/src/ball_vision/config/debug.yaml
+[INFO] [detector-1]: process started with pid [221757]
+[INFO] [video_source-2]: process started with pid [221758]
+[INFO] [preview-3]: process started with pid [221759]
+[INFO] [review-4]: process started with pid [221760]
+[detector-1] [INFO] [1796136599.958716362] [detector]: Effective minimum_fill=0.58
+[video_source-2] [INFO] [1796136600.005318429] [video_source]: Source started at 2 fps
+[detector-1] [INFO] [1796136600.029563151] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796136601.047832991] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136602.035625118] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136603.035500737] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136604.035487798] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136605.034801539] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136606.034643819] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136607.034954553] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136608.034595305] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136609.034863108] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136610.035595814] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136611.036964039] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136612.036528216] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136613.036616556] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136614.034576152] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136615.034862959] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136616.034914248] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796136616.523386273] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136616.634732609] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136616.995968215] [video_source]: Frame 2
+[preview-3] [INFO] [1796136616.998380049] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136617.034524035] [preview]: STATS received=2 valid=2 detected=0
+[preview-3] [INFO] [1796136617.109905459] [preview]: STATE STALE
+[preview-3] [INFO] [1796136617.496842590] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136617.609619275] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136617.995706546] [video_source]: Frame 4
+[preview-3] [INFO] [1796136617.997459579] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136618.034873274] [preview]: STATS received=4 valid=4 detected=0
+[preview-3] [INFO] [1796136618.110698439] [preview]: STATE STALE
+[preview-3] [INFO] [1796136618.500205989] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136618.611398886] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136618.996270822] [video_source]: Frame 6
+[preview-3] [INFO] [1796136618.998370161] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136619.036282792] [preview]: STATS received=6 valid=6 detected=0
+[preview-3] [INFO] [1796136619.111169297] [preview]: STATE STALE
+[preview-3] [INFO] [1796136619.497391121] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136619.611581953] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136619.995730968] [video_source]: Frame 8
+[preview-3] [INFO] [1796136619.997390430] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136620.036376152] [preview]: STATS received=8 valid=8 detected=0
+[preview-3] [INFO] [1796136620.111144794] [preview]: STATE STALE
+[preview-3] [INFO] [1796136620.496820657] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136620.611197862] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136620.995378231] [video_source]: Frame 10
+[preview-3] [INFO] [1796136620.997007646] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136621.036876527] [preview]: STATS received=10 valid=10 detected=0
+[preview-3] [INFO] [1796136621.109682123] [preview]: STATE STALE
+[preview-3] [INFO] [1796136621.496861612] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136621.609583275] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136621.995578545] [video_source]: Frame 12
+[preview-3] [INFO] [1796136621.997422598] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136622.034791588] [preview]: STATS received=12 valid=12 detected=0
+[preview-3] [INFO] [1796136622.110027149] [preview]: STATE STALE
+[preview-3] [INFO] [1796136622.496881076] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136622.609554056] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136622.995723566] [video_source]: Frame 14
+[preview-3] [INFO] [1796136622.997094193] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136623.034670034] [preview]: STATS received=14 valid=14 detected=0
+[preview-3] [INFO] [1796136623.109881149] [preview]: STATE STALE
+[preview-3] [INFO] [1796136623.496827652] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136623.609860268] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136623.995337074] [video_source]: Frame 16
+[preview-3] [INFO] [1796136623.996723663] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136624.035209601] [preview]: STATS received=16 valid=16 detected=0
+[preview-3] [INFO] [1796136624.110101651] [preview]: STATE STALE
+[preview-3] [INFO] [1796136624.496468056] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136624.609615401] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136624.995465712] [video_source]: Frame 18
+[preview-3] [INFO] [1796136624.996932058] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136625.034955378] [preview]: STATS received=18 valid=18 detected=0
+[preview-3] [INFO] [1796136625.109842860] [preview]: STATE STALE
+[preview-3] [INFO] [1796136625.496921784] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136625.609663625] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136625.995181583] [video_source]: Frame 20
+[preview-3] [INFO] [1796136625.996980048] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136626.036602152] [preview]: STATS received=20 valid=20 detected=0
+[preview-3] [INFO] [1796136626.111321084] [preview]: STATE STALE
+[preview-3] [INFO] [1796136626.497673247] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136626.610339010] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136626.995569886] [video_source]: Frame 22
+[preview-3] [INFO] [1796136626.997163700] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136627.035975526] [preview]: STATS received=22 valid=22 detected=0
+[preview-3] [INFO] [1796136627.111154664] [preview]: STATE STALE
+[preview-3] [INFO] [1796136627.497246912] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136627.611194098] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136627.995652639] [video_source]: Frame 24
+[preview-3] [INFO] [1796136627.997291937] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136628.035778841] [preview]: STATS received=24 valid=24 detected=0
+[preview-3] [INFO] [1796136628.111294352] [preview]: STATE STALE
+[preview-3] [INFO] [1796136628.497155704] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136628.611318306] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136628.995298577] [video_source]: Frame 26
+[preview-3] [INFO] [1796136628.996779812] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136629.034717938] [preview]: STATS received=26 valid=26 detected=0
+[preview-3] [INFO] [1796136629.109636311] [preview]: STATE STALE
+[preview-3] [INFO] [1796136629.496959909] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136629.609561122] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136629.995130723] [video_source]: Frame 28
+[preview-3] [INFO] [1796136629.996646593] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136630.034554895] [preview]: STATS received=28 valid=28 detected=0
+[preview-3] [INFO] [1796136630.109809272] [preview]: STATE STALE
+[preview-3] [INFO] [1796136630.496960460] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136630.609847538] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136630.995247786] [video_source]: Frame 30
+[preview-3] [INFO] [1796136630.996995666] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136631.034665193] [preview]: STATS received=30 valid=30 detected=0
+[preview-3] [INFO] [1796136631.109659412] [preview]: STATE STALE
+[preview-3] [INFO] [1796136631.497030927] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136631.609654156] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136631.994980301] [video_source]: Frame 32
+[preview-3] [INFO] [1796136631.996560568] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136632.034844020] [preview]: STATS received=32 valid=32 detected=0
+[preview-3] [INFO] [1796136632.109809490] [preview]: STATE STALE
+[preview-3] [INFO] [1796136632.496648515] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136632.609759379] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136632.995293182] [video_source]: Frame 34
+[preview-3] [INFO] [1796136632.996717423] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136633.034771154] [preview]: STATS received=34 valid=34 detected=0
+[preview-3] [INFO] [1796136633.109556261] [preview]: STATE STALE
+[preview-3] [INFO] [1796136633.496738601] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136633.609721790] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136633.995224847] [video_source]: Frame 36
+[preview-3] [INFO] [1796136633.997007873] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136634.034659802] [preview]: STATS received=36 valid=36 detected=0
+[preview-3] [INFO] [1796136634.109685680] [preview]: STATE STALE
+[preview-3] [INFO] [1796136634.497415664] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136634.610178756] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136634.995204943] [video_source]: Frame 38
+[preview-3] [INFO] [1796136634.996969154] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136635.035601430] [preview]: STATS received=38 valid=38 detected=0
+[preview-3] [INFO] [1796136635.110709822] [preview]: STATE STALE
+[preview-3] [INFO] [1796136635.496583895] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136635.609936869] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136635.999445512] [video_source]: Frame 40
+[preview-3] [INFO] [1796136636.001215330] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136636.035845173] [preview]: STATS received=40 valid=40 detected=0
+[preview-3] [INFO] [1796136636.109621107] [preview]: STATE STALE
+[preview-3] [INFO] [1796136636.135453544] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796136636.498154489] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136636.610040866] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136636.996965480] [video_source]: Frame 42
+[preview-3] [INFO] [1796136636.998714604] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136637.035659671] [preview]: STATS received=42 valid=42 detected=0
+[preview-3] [INFO] [1796136637.110466077] [preview]: STATE STALE
+[preview-3] [INFO] [1796136637.497342362] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136637.610383606] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136637.995105927] [video_source]: Frame 44
+[preview-3] [INFO] [1796136637.996821706] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136638.035094912] [preview]: STATS received=44 valid=44 detected=0
+[preview-3] [INFO] [1796136638.109736503] [preview]: STATE STALE
+[preview-3] [INFO] [1796136638.496517723] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136638.609993019] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136638.995051608] [video_source]: Frame 46
+[preview-3] [INFO] [1796136638.997046569] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136639.034523196] [preview]: STATS received=46 valid=46 detected=0
+[preview-3] [INFO] [1796136639.109842115] [preview]: STATE STALE
+[preview-3] [INFO] [1796136639.496866953] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136639.609569883] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136639.995434763] [video_source]: Frame 48
+[preview-3] [INFO] [1796136639.996757736] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136640.035052710] [preview]: STATS received=48 valid=48 detected=0
+[preview-3] [INFO] [1796136640.109755291] [preview]: STATE STALE
+[preview-3] [INFO] [1796136640.497078345] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136640.609587050] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136640.995313757] [video_source]: Frame 50
+[preview-3] [INFO] [1796136640.997481913] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136641.034538883] [preview]: STATS received=50 valid=50 detected=0
+[preview-3] [INFO] [1796136641.109677202] [preview]: STATE STALE
+[preview-3] [INFO] [1796136641.496967241] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136641.609591181] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136641.995331934] [video_source]: Frame 52
+[preview-3] [INFO] [1796136641.996484744] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136642.035007925] [preview]: STATS received=52 valid=52 detected=0
+[preview-3] [INFO] [1796136642.110644828] [preview]: STATE STALE
+[preview-3] [INFO] [1796136642.499556723] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136642.611595147] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136643.005766641] [video_source]: Frame 54
+[preview-3] [INFO] [1796136643.007264597] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136643.036881014] [preview]: STATS received=54 valid=54 detected=0
+[preview-3] [INFO] [1796136643.110455246] [preview]: STATE STALE
+[preview-3] [INFO] [1796136643.497558099] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136643.610154393] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136643.999368590] [video_source]: Frame 56
+[preview-3] [INFO] [1796136644.001073790] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136644.035393079] [preview]: STATS received=56 valid=56 detected=0
+[preview-3] [INFO] [1796136644.111572324] [preview]: STATE STALE
+[preview-3] [INFO] [1796136644.500052283] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136644.610309148] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136645.005228763] [video_source]: Frame 58
+[preview-3] [INFO] [1796136645.006527654] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136645.036483894] [preview]: STATS received=58 valid=58 detected=0
+[preview-3] [INFO] [1796136645.110227568] [preview]: STATE STALE
+[preview-3] [INFO] [1796136645.503576803] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136645.611061310] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136645.995520718] [video_source]: Frame 60
+[preview-3] [INFO] [1796136645.997266596] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136646.034620373] [preview]: STATS received=60 valid=60 detected=0
+[preview-3] [INFO] [1796136646.109541462] [preview]: STATE STALE
+[preview-3] [INFO] [1796136646.496711671] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136646.609841687] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136646.994930605] [video_source]: Frame 62
+[preview-3] [INFO] [1796136646.996848487] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136647.034929559] [preview]: STATS received=62 valid=62 detected=0
+[preview-3] [INFO] [1796136647.109851863] [preview]: STATE STALE
+[preview-3] [INFO] [1796136647.496512527] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136647.609754114] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136647.995492399] [video_source]: Frame 64
+[preview-3] [INFO] [1796136647.997278659] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136648.034763825] [preview]: STATS received=64 valid=64 detected=0
+[preview-3] [INFO] [1796136648.109585380] [preview]: STATE STALE
+[preview-3] [INFO] [1796136648.496576350] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136648.609573694] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136648.995452886] [video_source]: Frame 66
+[preview-3] [INFO] [1796136648.997089959] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136649.034589577] [preview]: STATS received=66 valid=66 detected=0
+[preview-3] [INFO] [1796136649.109630586] [preview]: STATE STALE
+[preview-3] [INFO] [1796136649.497436637] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136649.609595949] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136649.995172951] [video_source]: Frame 68
+[preview-3] [INFO] [1796136649.997072398] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136650.034768684] [preview]: STATS received=68 valid=68 detected=0
+[preview-3] [INFO] [1796136650.110996275] [preview]: STATE STALE
+[preview-3] [INFO] [1796136650.504458532] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136650.611441323] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136651.000095807] [video_source]: Frame 70
+[preview-3] [INFO] [1796136651.001872892] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136651.036519111] [preview]: STATS received=70 valid=70 detected=0
+[preview-3] [INFO] [1796136651.111360607] [preview]: STATE STALE
+[preview-3] [INFO] [1796136651.498146748] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136651.611025882] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136651.995885987] [video_source]: Frame 72
+[preview-3] [INFO] [1796136651.997304189] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136652.035684210] [preview]: STATS received=72 valid=72 detected=0
+[preview-3] [INFO] [1796136652.109651840] [preview]: STATE STALE
+[preview-3] [INFO] [1796136652.500321609] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136652.611506548] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136653.000592723] [video_source]: Frame 74
+[preview-3] [INFO] [1796136653.002617890] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136653.036731623] [preview]: STATS received=74 valid=74 detected=0
+[preview-3] [INFO] [1796136653.110171861] [preview]: STATE STALE
+[preview-3] [INFO] [1796136653.497262976] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136653.609661145] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136653.995109836] [video_source]: Frame 76
+[preview-3] [INFO] [1796136653.996544673] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136654.034591333] [preview]: STATS received=76 valid=76 detected=0
+[preview-3] [INFO] [1796136654.109584679] [preview]: STATE STALE
+[preview-3] [INFO] [1796136654.497807309] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136654.610213744] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136654.995007495] [video_source]: Frame 78
+[preview-3] [INFO] [1796136654.997112080] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136655.034568086] [preview]: STATS received=78 valid=78 detected=0
+[preview-3] [INFO] [1796136655.109873446] [preview]: STATE STALE
+[preview-3] [INFO] [1796136655.497003481] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136655.609597281] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136655.995034376] [video_source]: Frame 80
+[preview-3] [INFO] [1796136655.996968961] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796136656.034582360] [preview]: STATS received=80 valid=80 detected=1
+[preview-3] [INFO] [1796136656.109857770] [preview]: STATE STALE
+[preview-3] [INFO] [1796136656.496858316] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796136656.609623914] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136656.994963015] [video_source]: Frame 82
+[preview-3] [INFO] [1796136656.996928537] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136657.034555800] [preview]: STATS received=82 valid=82 detected=2
+[preview-3] [INFO] [1796136657.109765917] [preview]: STATE STALE
+[preview-3] [INFO] [1796136657.497024225] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136657.609645096] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136657.995258983] [video_source]: Frame 84
+[preview-3] [INFO] [1796136657.997148646] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136658.035003602] [preview]: STATS received=84 valid=84 detected=2
+[preview-3] [INFO] [1796136658.110240115] [preview]: STATE STALE
+[preview-3] [INFO] [1796136658.501525777] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136658.611515127] [preview]: STATE STALE
+[preview-3] [INFO] [1796136658.819369691] [preview]: Saved /home/nobody-le/projects/rt-ros2-training-lab/runs/snapshots/snapshot_20261201-225058_813775.png
+[video_source-2] [INFO] [1796136659.001750422] [video_source]: Frame 86
+[preview-3] [INFO] [1796136659.004580016] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136659.036046927] [preview]: STATS received=86 valid=86 detected=2
+[preview-3] [INFO] [1796136659.110891687] [preview]: STATE STALE
+[preview-3] [INFO] [1796136659.497861551] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136659.611138373] [preview]: STATE STALE
+[preview-3] [INFO] [1796136659.615255989] [preview]: Saved /home/nobody-le/projects/rt-ros2-training-lab/runs/snapshots/snapshot_20261201-225059_612941.png
+[video_source-2] [INFO] [1796136659.995400543] [video_source]: Frame 88
+[preview-3] [INFO] [1796136659.997109289] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136660.035060362] [preview]: STATS received=88 valid=88 detected=2
+[preview-3] [INFO] [1796136660.109859153] [preview]: STATE STALE
+[preview-3] [INFO] [1796136660.500179750] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136660.610200892] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136660.998999715] [video_source]: Frame 90
+[preview-3] [INFO] [1796136661.003122124] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136661.035108534] [preview]: STATS received=90 valid=90 detected=2
+[preview-3] [INFO] [1796136661.109707367] [preview]: STATE STALE
+[preview-3] [INFO] [1796136661.496741288] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136661.609645887] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136661.995628552] [video_source]: Frame 92
+[preview-3] [INFO] [1796136661.996845061] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136662.034708834] [preview]: STATS received=92 valid=92 detected=2
+[preview-3] [INFO] [1796136662.109842345] [preview]: STATE STALE
+[preview-3] [INFO] [1796136662.496623107] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136662.609844093] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136662.995244690] [video_source]: Frame 94
+[preview-3] [INFO] [1796136662.996966703] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136663.034794108] [preview]: STATS received=94 valid=94 detected=2
+[preview-3] [INFO] [1796136663.109754716] [preview]: STATE STALE
+[preview-3] [INFO] [1796136663.496936918] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136663.609566947] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136663.995170705] [video_source]: Frame 96
+[preview-3] [INFO] [1796136663.996943913] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136664.034474665] [preview]: STATS received=96 valid=96 detected=2
+[preview-3] [INFO] [1796136664.109620560] [preview]: STATE STALE
+[preview-3] [INFO] [1796136664.496826374] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136664.609657465] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136664.994964867] [video_source]: Frame 98
+[preview-3] [INFO] [1796136664.996731110] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136665.034962631] [preview]: STATS received=98 valid=98 detected=2
+[preview-3] [INFO] [1796136665.109683519] [preview]: STATE STALE
+[preview-3] [INFO] [1796136665.496866452] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136665.609559410] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136665.995001128] [video_source]: Frame 100
+[preview-3] [INFO] [1796136665.996527318] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136666.034831275] [preview]: STATS received=100 valid=100 detected=2
+[preview-3] [INFO] [1796136666.109584524] [preview]: STATE STALE
+[preview-3] [INFO] [1796136666.497271940] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796136666.610386081] [preview]: STATE STALE
+[video_source-2] [INFO] [1796136666.996980431] [video_source]: Frame 102
+[preview-3] [INFO] [1796136666.998472722] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796136667.035105727] [preview]: STATS received=102 valid=102 detected=3
+[preview-3] [INFO] [1796136667.110701864] [preview]: STATE STALE
+[preview-3] [INFO] [1796136667.497597246] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796136667.610547778] [preview]: STATE STALE
+[preview-3] [INFO] [1796136667.620052098] [preview]: Saved /home/nobody-le/projects/rt-ros2-training-lab/runs/snapshots/snapshot_20261201-225107_617929.png
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)

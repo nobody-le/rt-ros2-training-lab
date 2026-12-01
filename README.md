@@ -136,20 +136,37 @@ grep "^$S," runs/task02_debug/preview.csv
 
 ## 任务三　保存训练快照与复查录像
 
-启动时暂停供图，可先验证没有图像的情况。预览节点已接好标注图像缓存，预期服务为 `/preview/save_snapshot`，类型为 `std_srvs/srv/Trigger`。
+预览节点提供 `/preview/save_snapshot`，类型为 `std_srvs/srv/Trigger`。`snapshot_input:=true` 时它订阅 `/ball/debug_image` 并缓存最新标注图；服务把缓存写到 `snapshot_dir`，默认 `runs/snapshots/`。没有缓存时返回 `success=False`，有缓存时返回保存路径。
+
+启动时暂停供图，先验证无图像应答：
 
 ```bash
-ros2 launch ball_vision ball_pipeline.launch.py video:="$PWD/assets/clip_a.mp4" paused:=true snapshot_input:=true review:=true
+ros2 launch ball_vision ball_pipeline.launch.py video:="$PWD/assets/clip_a.mp4" \
+  paused:=true fps:=2.0 snapshot_input:=true review:=true
+ros2 service call /preview/save_snapshot std_srvs/srv/Trigger
+# success=False, message='No annotated image received yet'
 ```
 
-需要生成画面时将 `/video_source` 的 `paused` 改为 `false`。快照放在 `runs/snapshots/`，成功应答应报告保存路径。动作的两个起始用例：
+恢复供图，等预览进入 `STATE DETECTED` 后再次调用；`fps:=2.0` 便于在检测帧的缓存窗口内调用，必要时重复调用直到保存到带绿圈的图：
+
+```bash
+ros2 param set --no-daemon --spin-time 5 /video_source paused false
+ros2 service call /preview/save_snapshot std_srvs/srv/Trigger
+# success=True, message='Saved .../runs/snapshots/snapshot_....png'
+```
+
+保存结果见 [annotated_snapshot.png](submission/task03/annotated_snapshot.png)。动作名 `/ball/review`，类型 `ball_review_interfaces/action/ReviewBag`；`review:=true` 时动作服务器随链路启动。两次复查：
 
 ```bash
 ros2 run ball_vision review_client "$PWD/assets/reference_bag" --start-frame 75 --frame-count 30
 ros2 run ball_vision review_client "$PWD/assets/reference_bag" --start-frame 15 --frame-count 90 --cancel-after 0.5
 ```
 
-动作帧号从 0 开始。两次终态分别应为 `SUCCEEDED` 和 `CANCELED`，取消时的统计只覆盖已经处理的帧。
+本次结果：完整复查反馈 `10/2`、`20/2`、`30/6`（帧数/检测数），终态 `SUCCEEDED`，共 30 帧、6 次检测；取消复查反馈 `10/0`、`20/0`，终态 `CANCELED`，只统计已处理的 24 帧。动作帧号从 0 开始。
+
+保存快照用服务，因为它是一次短请求-响应，调用方只需立即得到成功与否和文件路径；复查录像用动作，因为处理时间长，需要进度反馈并支持中途取消。
+
+完整应答、动作输出和说明见 [`submission/task03/`](submission/task03/)。
 
 ## 任务四　验证预览实时性与复盘完整性
 
