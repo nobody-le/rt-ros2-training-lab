@@ -1,0 +1,74 @@
+{
+  "frames": [
+    {
+      "frame": 80,
+      "stamp_ns": 1700000002666666666,
+      "frame_id": "camera_optical_frame",
+      "image": "frames/frame_080.png",
+      "reference": {
+        "count": 1,
+        "detections": [
+          {
+            "center_x": 108.0,
+            "center_y": 82.0,
+            "size_x": 60.0,
+            "size_y": 60.0
+          }
+        ]
+      },
+      "replay": {
+        "count": 1,
+        "detections": [
+          {
+            "center_x": 108.0,
+            "center_y": 82.0,
+            "size_x": 60.0,
+            "size_y": 60.0
+          }
+        ]
+      }
+    },
+    {
+      "frame": 94,
+      "stamp_ns": 1700000003133333333,
+      "frame_id": "camera_optical_frame",
+      "image": "frames/frame_094.png",
+      "reference": {
+        "count": 0,
+        "detections": []
+      },
+      "replay": {
+        "count": 0,
+        "detections": []
+      }
+    },
+    {
+      "frame": 104,
+      "stamp_ns": 1700000003466666666,
+      "frame_id": "camera_optical_frame",
+      "image": "frames/frame_104.png",
+      "reference": {
+        "count": 1,
+        "detections": [
+          {
+            "center_x": 47.0,
+            "center_y": 111.0,
+            "size_x": 70.0,
+            "size_y": 70.0
+          }
+        ]
+      },
+      "replay": {
+        "count": 1,
+        "detections": [
+          {
+            "center_x": 47.0,
+            "center_y": 111.0,
+            "size_x": 70.0,
+            "size_y": 70.0
+          }
+        ]
+      }
+    }
+  ]
+}

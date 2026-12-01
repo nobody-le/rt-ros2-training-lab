@@ -1,0 +1,33 @@
+digraph pipeline {
+  rankdir=LR;
+  graph [fontname="DejaVu Sans", fontsize=11, pad=0.3];
+  node [shape=box, style="rounded", fontname="DejaVu Sans", fontsize=11];
+  edge [fontname="DejaVu Sans", fontsize=9];
+
+  subgraph cluster_video {
+    label="Video mode";
+    fontname="DejaVu Sans";
+    style="rounded";
+    video [label="assets/clip_a.mp4"];
+    source [label="video_source\npublisher: /camera/image_raw\nstamp = node clock"];
+    video -> source;
+  }
+
+  subgraph cluster_bag {
+    label="Reference bag mode";
+    fontname="DejaVu Sans";
+    style="rounded";
+    bag [label="assets/reference_bag"];
+    player [label="ros2 bag play\n--topics /camera/image_raw\npublisher: /camera/image_raw\nstamp = recorded history"];
+    bag -> player;
+  }
+
+  detector [label="detector\npublisher: /ball/detection\nheader stamp/frame_id = source image"];
+  preview [label="preview\n/ball/detection\nuse_live_age:=false in bag mode"];
+  record [label="ros2 bag record\nruns/task01_replay\nreplay result only", style="rounded,dashed"];
+
+  source -> detector;
+  player -> detector;
+  detector -> preview;
+  detector -> record [style=dashed];
+}

@@ -1,0 +1,10 @@
+Recorded raw frames: 116
+Paired frames: 116
+Unpaired raw frames: 0
+Reference results without a replay result: 0
+Replay results without a reference result: 0
+Results without a recorded raw frame: original=0, replay=0
+Empty/non-empty mismatches: 0
+Detection-count mismatches: 0
+Frames with a changed box: 0
+Maximum box coordinate/size difference: 0 px
