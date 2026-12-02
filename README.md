@@ -116,6 +116,15 @@ ros2 param set --no-daemon --spin-time 5 /detector minimum_fill 1.0
 ros2 param get --no-daemon --spin-time 5 /detector minimum_fill
 ```
 
+`config/debug.yaml` 里的 0.58 是显式写入的，不能证明节点默认值。显式传入省略 `minimum_fill` 的配置时，由节点声明默认值补上：
+
+```bash
+ros2 launch ball_vision ball_pipeline.launch.py mode:=debug \
+  config:="$PWD/cases/params/debug_missing_fill.yaml" \
+  video:="$PWD/assets/clip_a.mp4" loop:=false
+# [detector-1] [INFO] ... [detector]: Effective minimum_fill=0.58
+```
+
 `loop:=true` 时 `source.csv` 的帧号跨轮累加；片段 A 每轮 116 帧，第 k 轮的第 80 帧是 `116*k+80`。用 `source.csv` 的帧号取时间戳，再到 `preview.csv` 查同一时间戳的检测记录：
 
 ```bash
@@ -130,7 +139,7 @@ grep "^$S," runs/task02_debug/preview.csv
 | 1 | 80 | 80 | 1796118795655063331 | 0.58 | 1 |
 | 7 | 80 | 776 | 1796118818855062023 | 1.0 | 0 |
 
-比赛模式必须显式提供完整配置并通过预检，不能依赖默认值；调试模式可省略配置使用 `debug.yaml` 的 0.58，也可显式局部覆盖（如 `explicit_default.yaml`），任何显式配置仍会校验。运行中改参只用于调试，确认后应写回配置并重启。
+比赛模式必须显式提供完整配置并通过预检，不能依赖默认值；调试模式可省略配置使用 `debug.yaml` 的 0.58，也可显式局部覆盖（如 `explicit_default.yaml`）；显式配置省略 `minimum_fill` 时使用节点默认 0.58，任何显式配置仍会校验。运行中改参只用于调试，确认后应写回配置并重启。
 
 完整日志、`frame80_before_after.csv` 和说明见 [`submission/task02/`](submission/task02/)。
 

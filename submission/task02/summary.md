@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | `ros2_ws/src/ball_vision/config/debug.yaml` | 调试基线；`mode:=debug` 省略 `config:=` 时使用 | 0.58 |
 | `ros2_ws/src/ball_vision/config/competition.yaml` | 比赛配置；必须显式传入 | 0.58 |
+| `cases/params/debug_missing_fill.yaml` | 调试局部配置；显式传入且省略 `minimum_fill` | 未写（节点默认 0.58） |
 
 启动入口在创建任何节点前校验配置：顶层节点必须是 `detector`，参数名必须已知，`minimum_fill` 必须是 `[0, 1]` 内的浮点数，比赛配置必须包含全部检测参数。
 
@@ -48,6 +49,21 @@
 [INFO] [launch.user]: Detector config mode=debug path=.../config/debug.yaml
 [detector-1] [INFO] ... [detector]: Effective minimum_fill=0.58
 ```
+
+`debug.yaml` 显式写了 0.58，省略 `config:=` 只能证明用了这份配置。为单独验证节点内建的默认值，显式传入省略 `minimum_fill` 的配置：
+
+```bash
+ros2 launch ball_vision ball_pipeline.launch.py mode:=debug \
+  config:="$PWD/cases/params/debug_missing_fill.yaml" \
+  video:="$PWD/assets/clip_a.mp4" loop:=false
+```
+
+```text
+[INFO] [launch.user]: Detector config mode=debug path=.../cases/params/debug_missing_fill.yaml
+[detector-1] [INFO] ... [detector]: Effective minimum_fill=0.58
+```
+
+该配置只写其余四个参数，`minimum_fill` 由节点的 `declare_parameters` 默认值补上。完整日志见 `debug_default_missing_fill.log`。
 
 运行中改为浮点 `1.0`：
 

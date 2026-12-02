@@ -1,0 +1,31 @@
+[INFO] [launch]: All log files can be found below /home/nobody-le/.ros/log/2026-12-02-12-33-13-252051-nobody-257331
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Detector config mode=debug path=/home/nobody-le/projects/rt-ros2-training-lab/cases/params/debug_missing_fill.yaml
+[INFO] [detector-1]: process started with pid [257334]
+[INFO] [video_source-2]: process started with pid [257335]
+[INFO] [preview-3]: process started with pid [257336]
+[detector-1] [INFO] [1796185993.786379777] [detector]: Effective minimum_fill=0.58
+[video_source-2] [INFO] [1796185993.830591844] [video_source]: Source started at 30 fps
+[detector-1] [INFO] [1796185993.869807281] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796185993.979066220] [preview]: STATE NO_DETECTION
+[video_source-2] [INFO] [1796185994.819237933] [video_source]: Frame 30
+[preview-3] [INFO] [1796185994.872733936] [preview]: STATS received=28 valid=28 detected=0
+[video_source-2] [INFO] [1796185995.819201673] [video_source]: Frame 60
+[preview-3] [INFO] [1796185995.872916713] [preview]: STATS received=58 valid=58 detected=0
+[preview-3] [INFO] [1796185996.488356945] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796185996.554622560] [preview]: STATE NO_DETECTION
+[video_source-2] [INFO] [1796185996.819472587] [video_source]: Frame 90
+[preview-3] [INFO] [1796185996.872778799] [preview]: STATS received=88 valid=88 detected=2
+[preview-3] [INFO] [1796185997.221495123] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796185997.354119460] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796185997.420956269] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796185997.520893031] [preview]: STATE NO_DETECTION
+[video_source-2] [INFO] [1796185997.718823608] [video_source]: END_OF_INPUT frames=116
+[preview-3] [INFO] [1796185997.797608158] [preview]: STATE STALE
+[preview-3] [INFO] [1796185997.872962311] [preview]: STATS received=113 valid=113 detected=9
+[preview-3] [INFO] [1796185998.197617571] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796185998.872738714] [preview]: STATS received=113 valid=113 detected=9
+[preview-3] [INFO] [1796185999.872702733] [preview]: STATS received=113 valid=113 detected=9
+[preview-3] [INFO] [1796186000.872735549] [preview]: STATS received=113 valid=113 detected=9
+[preview-3] [INFO] [1796186001.872736879] [preview]: STATS received=113 valid=113 detected=9
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
